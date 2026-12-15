@@ -1,0 +1,17 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap");
+@import "tailwindcss";
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    background: #f7f7f5;
+  }
+  body {
+    min-width: 320px;
+    font-family: "Manrope", sans-serif;
+  }
+  ::selection {
+    background: #111;
+    color: #fff;
+  }
+}
